@@ -10,12 +10,16 @@
   ],
   "browser_specific_settings": {
     "gecko": {
-      "id": ""id": "{a2e7c941-6d38-4f5b-9b21-83c0e7a4d652}",
+      "id": "{a2e7c941-6d38-4f5b-9b21-83c0e7a4d652}",
       "strict_min_version": "128.0",
       "data_collection_permissions": {
         "required": ["none"]
       }
     }
+  },
+  "icons": {
+    "48": "icons/48-AiProjectExport-Icon.ico",
+    "96": "icons/96-AiProjectExport-Icon.ico"
   },
   "content_scripts": [
     {
