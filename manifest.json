@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "AI Project Archive",
+  "version": "0.2.0",
+  "description": "Create a structured local archive of ChatGPT and Claude Projects, conversations and available files.",
+  "permissions": [],
+  "host_permissions": [
+    "https://chatgpt.com/*",
+    "https://claude.ai/*"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": ""id": "{a2e7c941-6d38-4f5b-9b21-83c0e7a4d652}",
+      "strict_min_version": "128.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*", "https://claude.ai/*"],
+      "js": ["zip.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
